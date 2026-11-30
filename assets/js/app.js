@@ -86,6 +86,11 @@
         "a11y.g2.d2": "Ảnh 2: Đối soát viễn thông",
         "a11y.g2.d3": "Ảnh 3: Báo Cáo",
         "deck.detail": "Chi tiết →",
+        "lightbox.close": "Đóng",
+        "lightbox.enlarge": "Phóng to ảnh",
+        "lightbox.counter": "{n} / {total}",
+        "lightbox.hintFit": "Bấm vào ảnh để xem kích thước thật",
+        "lightbox.hintFull": "Bấm vào ảnh để thu vừa màn hình · cuộn để di chuyển",
         "proj.p0.flagship": "⭐ Dự án Flagship",
         "proj.p0.title": "Themis — Trợ Lý Pháp Lý AI",
         "proj.p0.nba.btn": "Trải nghiệm thử Themis Legal AI →",
@@ -367,6 +372,11 @@
         "a11y.g2.d2": "Image 2: Telecom reconciliation",
         "a11y.g2.d3": "Image 3: Reports",
         "deck.detail": "Details →",
+        "lightbox.close": "Close",
+        "lightbox.enlarge": "Enlarge image",
+        "lightbox.counter": "{n} / {total}",
+        "lightbox.hintFit": "Click the image for actual size",
+        "lightbox.hintFull": "Click the image to fit the screen · scroll to pan",
         "proj.p0.flagship": "⭐ Flagship Project",
         "proj.p0.title": "Themis — AI Legal Intelligence",
         "proj.p0.nba.btn": "Explore Themis Legal AI Demo →",
@@ -761,6 +771,91 @@
       const cap = document.getElementById('themis-caption'); // mobile only: the list hides descriptions there
       if (cap) cap.innerHTML = `<strong class="text-brand-navy">${dict[`themis.f${n}.title`]}</strong> — ${dict[`themis.f${n}.desc`]}`;
     }
+
+    // Screenshot lightbox: fit-to-screen, click the image for actual size, arrows / Esc / Tab trap.
+    // Stepping inside it also moves the viewer underneath, so closing leaves both on the same image.
+    let lightbox = { items: [], index: 0, step: null, opener: null, zoomed: false };
+
+    function openLightbox(kind, n) {
+      const lang = document.documentElement.lang === 'en' ? 'en' : 'vi';
+      const dict = translations[lang];
+      if (kind === 'themis') {
+        lightbox.items = THEMIS_SHOTS.map((shot, i) => ({ src: verdictGallery(lang)[shot], alt: dict[`themis.f${i + 1}.title`] || '' }));
+        lightbox.index = currentThemisFeature;
+        lightbox.step = (i) => setThemisFeature(i);
+      } else {
+        lightbox.items = projectGalleries[n].map((src, i) => ({ src, alt: dict[`a11y.g${n}.d${i + 1}`] || '' }));
+        lightbox.index = currentGalleryIndex[n];
+        lightbox.step = (i) => setGalleryImage(n, i);
+      }
+      lightbox.opener = document.activeElement;
+      document.getElementById('lightbox').classList.remove('hidden');
+      document.body.style.overflow = 'hidden';
+      renderLightbox();
+      document.getElementById('lightbox-close').focus();
+    }
+
+    function renderLightbox() {
+      const lang = document.documentElement.lang === 'en' ? 'en' : 'vi';
+      const dict = translations[lang];
+      const { items, index } = lightbox;
+      const img = document.getElementById('lightbox-img');
+      lightbox.zoomed = false;
+      img.className = 'm-auto max-w-full max-h-full object-contain rounded-lg shadow-2xl bg-white cursor-zoom-in';
+      img.style.width = '';
+      img.src = items[index].src;
+      img.alt = items[index].alt;
+      document.getElementById('lightbox-caption').textContent = items[index].alt;
+      document.getElementById('lightbox-count').textContent = dict['lightbox.counter'].replace('{n}', index + 1).replace('{total}', items.length);
+      document.getElementById('lightbox-hint').textContent = dict['lightbox.hintFit'];
+      document.getElementById('lightbox-stage').scrollTo(0, 0);
+      const many = items.length > 1;
+      document.getElementById('lightbox-prev').classList.toggle('hidden', !many);
+      document.getElementById('lightbox-next').classList.toggle('hidden', !many);
+      const nextImg = new Image(); nextImg.src = items[(index + 1) % items.length].src; // warm the cache for the next step
+    }
+
+    function stepLightbox(dir) {
+      const n = lightbox.items.length;
+      lightbox.index = (lightbox.index + dir + n) % n;
+      lightbox.step(lightbox.index);
+      renderLightbox();
+    }
+
+    function toggleLightboxZoom() {
+      const img = document.getElementById('lightbox-img');
+      const dict = translations[document.documentElement.lang === 'en' ? 'en' : 'vi'];
+      lightbox.zoomed = !lightbox.zoomed;
+      if (lightbox.zoomed) {
+        img.className = 'm-auto max-w-none max-h-none rounded-lg shadow-2xl bg-white cursor-zoom-out';
+        img.style.width = img.naturalWidth + 'px';
+      } else {
+        img.className = 'm-auto max-w-full max-h-full object-contain rounded-lg shadow-2xl bg-white cursor-zoom-in';
+        img.style.width = '';
+        document.getElementById('lightbox-stage').scrollTo(0, 0);
+      }
+      document.getElementById('lightbox-hint').textContent = dict[lightbox.zoomed ? 'lightbox.hintFull' : 'lightbox.hintFit'];
+    }
+
+    function closeLightbox() {
+      document.getElementById('lightbox').classList.add('hidden');
+      document.body.style.overflow = '';
+      if (lightbox.opener && lightbox.opener.focus) lightbox.opener.focus();
+    }
+
+    document.addEventListener('keydown', (e) => {
+      const box = document.getElementById('lightbox');
+      if (!box || box.classList.contains('hidden')) return;
+      if (e.key === 'Escape') closeLightbox();
+      else if (e.key === 'ArrowLeft' && lightbox.items.length > 1) stepLightbox(-1);
+      else if (e.key === 'ArrowRight' && lightbox.items.length > 1) stepLightbox(1);
+      else if (e.key === 'Tab') { // keep focus inside the dialog
+        const btns = [...box.querySelectorAll('button')].filter(b => !b.classList.contains('hidden'));
+        const at = btns.indexOf(document.activeElement);
+        e.preventDefault();
+        btns[(at + (e.shiftKey ? -1 : 1) + btns.length) % btns.length].focus();
+      }
+    });
 
     // 4 Process Step Data and Switcher
     let currentProcessStep = 0;
