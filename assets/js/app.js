@@ -29,19 +29,69 @@
         "showcase.badge": "THỰC TẾ TRIỂN KHAI · DOANH NGHIỆP LỚN",
         "showcase.title": "Một Vài Dự Án Tiêu Biểu Của Easy&nbsp;AI",
         "showcase.subtitle": "Khám phá dữ liệu nghiệp vụ thực tế, cấu trúc KPI theo ngành và các hành động tự động hóa AI đã vận hành tại các đối tác quy mô lớn.",
+        "themis.badge": "⭐ DỰ ÁN FLAGSHIP · TRỢ LÝ PHÁP LÝ AI",
+        "themis.title": "Themis — Hệ điều hành AI cho hãng luật",
+        "themis.subtitle": "Quản lý vụ việc, đọc email, tóm tắt hồ sơ và trả lời câu hỏi. AI làm phần việc lặp lại, luật sư giữ quyết định cuối cùng.",
+        "themis.f1.title": "AI Inbox — email tự tìm đúng vụ việc",
+        "themis.f1.desc": "AI đọc email đến và gợi ý hồ sơ phù hợp kèm mức tin cậy. Bạn xác nhận bằng một cú nhấp, không email nào được tự động lưu.",
+        "themis.f2.title": "Hỏi đáp theo hồ sơ vụ việc",
+        "themis.f2.desc": "Hỏi về vụ việc, điểm vướng hoặc nhờ soạn báo cáo trạng thái. Câu trả lời chỉ dựa trên tài liệu của vụ việc và được đối chiếu lại với hồ sơ.",
+        "themis.f3.title": "Bộ nhớ AI và hành động tiếp theo",
+        "themis.f3.desc": "Tóm tắt vụ việc với các dữ kiện được đánh dấu, bấm để mở tài liệu nguồn, cùng gợi ý việc nên làm tiếp theo.",
+        "themis.f4.title": "Sức khỏe hồ sơ toàn văn phòng",
+        "themis.f4.desc": "Điểm sức khỏe 0–100 cho từng vụ việc, điểm nghẽn, mốc pháp lý sắp tới và doanh thu trên một màn hình.",
+        "themis.f5.title": "Mọi thứ của một vụ việc ở một nơi",
+        "themis.f5.desc": "Giai đoạn, công việc, giờ tính phí, chi phí, tài liệu, hạn chót và liên hệ, kèm điểm sức khỏe của chính vụ việc đó.",
+        "themis.note": "Ảnh minh hoạ trên dữ liệu mẫu.",
+        "themis.t1.title": "Chỉ trả lời từ hồ sơ",
+        "themis.t1.desc": "Trợ lý chỉ dùng tài liệu của đúng vụ việc đó và cảnh báo khi một ý chưa đủ căn cứ.",
+        "themis.t2.title": "AI gợi ý, luật sư quyết định",
+        "themis.t2.desc": "Email và đề xuất đều chờ bạn xác nhận. Không có gì tự động lưu vào hồ sơ.",
+        "themis.t3.title": "Phân quyền theo vụ việc",
+        "themis.t3.desc": "Giới hạn ai được xem từng vụ việc, kể cả chặn riêng từng người dùng.",
+        "themis.cta.demo": "Đặt lịch demo Themis",
+        "themis.cta.more": "Xem các dự án triển khai",
+        "a11y.deck0.title": "Click để xem chi tiết dự án Trợ lý Pháp lý Themis",
+        "a11y.deck0.label": "Xem chi tiết dự án Themis — Trợ lý Pháp lý AI",
+        "a11y.deck0.alt": "Themis — Trợ Lý Pháp Lý AI, giao diện Dashboard",
+        "a11y.deck1.title": "Click để xem chi tiết dự án Quản lý Kho vận HL",
+        "a11y.deck1.label": "Xem chi tiết dự án HL Warehouse",
+        "a11y.deck1.alt": "HL Warehouse, giao diện Tổng quan KPI",
+        "a11y.deck2.title": "Click để xem chi tiết dự án Quản lý Hợp đồng HL",
+        "a11y.deck2.label": "Xem chi tiết dự án HL Contract Hub",
+        "a11y.deck2.alt": "HL Contract Hub, giao diện Quản lý Hợp đồng",
+        "a11y.themis.tabs": "Năng lực của Themis",
+        "a11y.proj.prev": "Dự án trước",
+        "a11y.proj.dot0": "Dự án 1: Themis Legal AI",
+        "a11y.proj.dot1": "Dự án 2: Logistics",
+        "a11y.proj.dot2": "Dự án 3: Contract Hub",
+        "a11y.proj.next": "Dự án tiếp theo",
+        "a11y.g0.alt": "Ảnh chụp giao diện sản phẩm Themis Legal AI",
+        "a11y.img.prev": "Ảnh trước",
+        "a11y.img.next": "Ảnh tiếp theo",
+        "a11y.g0.tabs": "Chọn ảnh minh hoạ Themis",
+        "a11y.g0.d1": "Ảnh 1: Dashboard",
+        "a11y.g0.d2": "Ảnh 2: Bên trong hồ sơ vụ việc",
+        "a11y.g0.d3": "Ảnh 3: AI Inbox tự khớp email với vụ việc",
+        "a11y.g0.d4": "Ảnh 4: AI Chat trả lời theo tài liệu vụ việc",
+        "a11y.g0.d5": "Ảnh 5: AI Memory và Next Best Action",
+        "a11y.g1.alt": "Ảnh chụp giao diện Tổng quan KPI kho vận",
+        "a11y.g1.tabs": "Chọn ảnh minh hoạ HL Warehouse",
+        "a11y.g1.d1": "Ảnh 1: Tổng quan KPI",
+        "a11y.g1.d2": "Ảnh 2: Quản lý Kho",
+        "a11y.g1.d3": "Ảnh 3: Xuất Nhập Kho",
+        "a11y.g2.alt": "Ảnh chụp giao diện Quản lý Hợp đồng HL",
+        "a11y.g2.tabs": "Chọn ảnh minh hoạ Contract Hub",
+        "a11y.g2.d1": "Ảnh 1: Quản lý Hợp đồng",
+        "a11y.g2.d2": "Ảnh 2: Đối soát viễn thông",
+        "a11y.g2.d3": "Ảnh 3: Báo Cáo",
+        "deck.detail": "Chi tiết →",
         "proj.p0.flagship": "⭐ Dự án Flagship",
         "proj.p0.title": "Themis — Trợ Lý Pháp Lý AI",
-        "proj.p0.client": "Triển khai thực tế tại một Tập đoàn Năng lượng & Xây dựng hàng đầu (Audit danh mục HĐ $185M+)",
-        "proj.p0.status": "AI Engine: Legal LLM Fine-Tuned · On-Premise Isolated · VIAC / ICC Ready",
         "proj.p0.nba.btn": "Trải nghiệm thử Themis Legal AI →",
         "proj.p1.title": "HL Warehouse",
-        "proj.p1.client": "Triển khai thực tế tại HL Warehouse",
-        "proj.p1.status": "AI Engine: v4.2 Active · Đồng bộ WMS Realtime",
-        "proj.sync": "Dữ liệu thời gian thực: Đồng bộ 12:45:00",
         "proj.p1.nba.btn": "Xem demo bài toán Quản lý Kho vận của bạn →",
         "proj.p2.title": "HL Contract Hub",
-        "proj.p2.client": "Triển khai thực tế tại HL Contract Hub",
-        "proj.p2.status": "AI Engine: v4.2 Active · Đồng bộ Chữ ký số Realtime",
         "proj.p2.nba.btn": "Xem demo bài toán Quản lý Hợp đồng của bạn →",
         "proj.p1.badge.short": "Quản lý Kho vận",
         "proj.p2.badge.short": "Quản lý Hợp đồng",
@@ -260,19 +310,69 @@
         "showcase.badge": "PRODUCTION DEPLOYMENTS · ENTERPRISE TIER",
         "showcase.title": "Selected Enterprise AI Deployments by Easy&nbsp;AI",
         "showcase.subtitle": "Explore live production metrics, industry-specific KPIs, and autonomous AI actions deployed across enterprise partners.",
+        "themis.badge": "⭐ FLAGSHIP PROJECT · AI LEGAL ASSISTANT",
+        "themis.title": "Themis — The AI operating system for law firms",
+        "themis.subtitle": "Matter management, email triage, case summaries and Q&A. AI does the repetitive work, lawyers keep the final call.",
+        "themis.f1.title": "AI Inbox — email finds its own matter",
+        "themis.f1.desc": "AI reads incoming email and suggests the right matter with a confidence level. You confirm in one click; nothing is filed automatically.",
+        "themis.f2.title": "Ask your case files",
+        "themis.f2.desc": "Ask about the case, blockers, or draft a status report. Answers come only from the matter's documents and are checked against its records.",
+        "themis.f3.title": "AI Memory and next best action",
+        "themis.f3.desc": "A case summary with highlighted facts, click to jump to the source document, plus a suggested next step.",
+        "themis.f4.title": "Firm-wide matter health",
+        "themis.f4.desc": "A 0–100 health score per matter, bottlenecks, upcoming legal milestones and revenue on one screen.",
+        "themis.f5.title": "Everything for a matter in one place",
+        "themis.f5.desc": "Phase, tasks, billable time, expenses, documents, deadlines and contacts, with that matter's own health score.",
+        "themis.note": "Illustrative screens on sample data.",
+        "themis.t1.title": "Answers from your files only",
+        "themis.t1.desc": "The assistant uses only that matter's documents and flags points the records don't fully support.",
+        "themis.t2.title": "AI suggests, lawyers decide",
+        "themis.t2.desc": "Emails and recommendations wait for your confirmation. Nothing is filed automatically.",
+        "themis.t3.title": "Per-matter permissions",
+        "themis.t3.desc": "Control who can see each matter, including blocking specific users.",
+        "themis.cta.demo": "Book a Themis demo",
+        "themis.cta.more": "See deployed projects",
+        "a11y.deck0.title": "Click to view the Themis AI Legal Assistant project",
+        "a11y.deck0.label": "View details of the Themis AI Legal Assistant project",
+        "a11y.deck0.alt": "Themis — AI Legal Assistant, dashboard screen",
+        "a11y.deck1.title": "Click to view the HL warehouse management project",
+        "a11y.deck1.label": "View details of the HL Warehouse project",
+        "a11y.deck1.alt": "HL Warehouse, KPI overview screen",
+        "a11y.deck2.title": "Click to view the HL contract management project",
+        "a11y.deck2.label": "View details of the HL Contract Hub project",
+        "a11y.deck2.alt": "HL Contract Hub, contract management screen",
+        "a11y.themis.tabs": "Themis capabilities",
+        "a11y.proj.prev": "Previous project",
+        "a11y.proj.dot0": "Project 1: Themis Legal AI",
+        "a11y.proj.dot1": "Project 2: Logistics",
+        "a11y.proj.dot2": "Project 3: Contract Hub",
+        "a11y.proj.next": "Next project",
+        "a11y.g0.alt": "Themis Legal AI product screenshot",
+        "a11y.img.prev": "Previous image",
+        "a11y.img.next": "Next image",
+        "a11y.g0.tabs": "Choose a Themis screenshot",
+        "a11y.g0.d1": "Image 1: Dashboard",
+        "a11y.g0.d2": "Image 2: Inside a matter",
+        "a11y.g0.d3": "Image 3: AI Inbox matches email to matters",
+        "a11y.g0.d4": "Image 4: AI Chat answers from matter documents",
+        "a11y.g0.d5": "Image 5: AI Memory and Next Best Action",
+        "a11y.g1.alt": "Warehouse KPI overview screenshot",
+        "a11y.g1.tabs": "Choose an HL Warehouse screenshot",
+        "a11y.g1.d1": "Image 1: KPI overview",
+        "a11y.g1.d2": "Image 2: Inventory management",
+        "a11y.g1.d3": "Image 3: Stock in and out",
+        "a11y.g2.alt": "Contract management screenshot",
+        "a11y.g2.tabs": "Choose a Contract Hub screenshot",
+        "a11y.g2.d1": "Image 1: Contract management",
+        "a11y.g2.d2": "Image 2: Telecom reconciliation",
+        "a11y.g2.d3": "Image 3: Reports",
+        "deck.detail": "Details →",
         "proj.p0.flagship": "⭐ Flagship Project",
         "proj.p0.title": "Themis — AI Legal Intelligence",
-        "proj.p0.client": "Live deployment at a leading Energy & Infrastructure Group ($185M+ contract audit portfolio)",
-        "proj.p0.status": "AI Engine: Legal LLM Fine-Tuned · On-Premise Isolated · VIAC / ICC Ready",
         "proj.p0.nba.btn": "Explore Themis Legal AI Demo →",
         "proj.p1.title": "HL Warehouse",
-        "proj.p1.client": "Live deployment at HL Warehouse",
-        "proj.p1.status": "AI Engine: v4.2 Active · Realtime WMS Sync",
-        "proj.sync": "Real-time data: Synced 12:45:00",
         "proj.p1.nba.btn": "Explore Warehouse Management Demo →",
         "proj.p2.title": "HL Contract Hub",
-        "proj.p2.client": "Live deployment at HL Contract Hub",
-        "proj.p2.status": "AI Engine: v4.2 Active · Realtime E-Signature Sync",
         "proj.p2.nba.btn": "Explore Contract Management Demo →",
         "proj.p1.badge.short": "Warehouse Management",
         "proj.p2.badge.short": "Contract Management",
@@ -485,6 +585,14 @@
         }
       });
 
+      // 2b. Localised attributes: data-i18n-alt / data-i18n-title / data-i18n-aria-label
+      ['alt', 'title', 'aria-label'].forEach(attr => {
+        document.querySelectorAll(`[data-i18n-${attr}]`).forEach(el => {
+          const v = dict[el.getAttribute(`data-i18n-${attr}`)];
+          if (v) el.setAttribute(attr, v);
+        });
+      });
+
       // 3. Update language toggle buttons visual state (Desktop & Mobile)
       const activeClass = 'px-3 py-1 rounded-full bg-brand-primary text-white shadow-sm font-bold transition-all duration-200 flex items-center gap-1.5';
       const inactiveClass = 'px-3 py-1 rounded-full text-slate-600 hover:text-brand-navy hover:bg-slate-200/50 font-medium transition-all duration-200 flex items-center gap-1.5';
@@ -515,7 +623,17 @@
         localStorage.setItem('easyai_lang', lang);
       } catch (e) {}
 
-      // 5. Re-render dynamic components in new language
+      // 5. Screenshots follow the page language (galleries + hero deck cards), then the Themis viewer
+      const shotLang = lang === 'en' ? 'en' : 'vi';
+      galleryOf.forEach((shots, i) => {
+        projectGalleries[i] = shots(shotLang);
+        setGalleryImage(i, currentGalleryIndex[i]);
+        const deckImg = document.getElementById(`deck-img-${i}`);
+        if (deckImg) deckImg.src = projectGalleries[i][0];
+      });
+      setThemisFeature(currentThemisFeature);
+
+      // 6. Re-render dynamic components in new language
       if (typeof switchProjectView === 'function') switchProjectView(currentProject);
       if (typeof switchProcessStep === 'function') switchProcessStep(currentProcessStep);
     }
@@ -528,28 +646,9 @@
 
     // 3 Enterprise Project Showcase Views Switcher
     let currentProject = 0;
-    const projectConfigs = [
-      {
-        url: "themis.easyai.internal/contract-audit-redline",
-        statusKey: "proj.p0.status",
-        clientKey: "proj.p0.client"
-      },
-      {
-        url: "warehub-hl.easyai-wallet.com",
-        statusKey: "proj.p1.status",
-        clientKey: "proj.p1.client"
-      },
-      {
-        url: "contracthub.hl.com/dashboard",
-        statusKey: "proj.p2.status",
-        clientKey: "proj.p2.client"
-      }
-    ];
 
     function switchProjectView(index) {
       currentProject = (index + 3) % 3;
-      const currentLang = document.documentElement.lang || 'vi';
-      const dict = translations[currentLang] || translations.vi;
 
       for (let i = 0; i < 3; i++) {
         const view = document.getElementById(`project-view-${i}`);
@@ -586,22 +685,6 @@
           : "w-2 h-2 rounded-full bg-slate-300 hover:bg-slate-400 transition-all cursor-pointer";
       });
 
-      // Update Mockup Bar Info
-      const cfg = projectConfigs[currentProject];
-      const urlEl = document.getElementById('project-mockup-url');
-      const statusEl = document.getElementById('project-mockup-status');
-      const clientEl = document.getElementById('project-mockup-client');
-
-      if (urlEl) urlEl.textContent = cfg.url;
-      if (statusEl) {
-        statusEl.setAttribute('data-i18n', cfg.statusKey);
-        statusEl.innerHTML = dict[cfg.statusKey] || '';
-      }
-      if (clientEl) {
-        clientEl.setAttribute('data-i18n', cfg.clientKey);
-        clientEl.innerHTML = dict[cfg.clientKey] || '';
-      }
-
       // Sync 3D deck card focus state
       for (let i = 0; i < 3; i++) {
         const card = document.getElementById(`deck-card-${i}`);
@@ -625,11 +708,12 @@
     }
 
     // Real product screenshot galleries (per project)
-    const projectGalleries = [
-      ['assets/img/projects/verdict-01.png', 'assets/img/projects/verdict-02.png', 'assets/img/projects/verdict-03.png', 'assets/img/projects/verdict-04.png'],
-      ['assets/img/projects/logistics-01.png', 'assets/img/projects/logistics-02.png', 'assets/img/projects/logistics-03.png'],
-      ['assets/img/projects/contracthub-01.png', 'assets/img/projects/contracthub-02.png', 'assets/img/projects/contracthub-03.png']
-    ];
+    // Every project's screenshots exist in two languages: <base>-vi-0N.png / <base>-en-0N.png.
+    // setLanguage() swaps the whole set (gallery + hero deck card).
+    const projectShots = (base, count) => (lang) => Array.from({ length: count }, (_, i) => `assets/img/projects/${base}-${lang}-0${i + 1}.png`);
+    const galleryOf = [projectShots('verdict', 5), projectShots('logistics', 3), projectShots('contracthub', 3)];
+    const verdictGallery = galleryOf[0];
+    const projectGalleries = galleryOf.map(shots => shots('vi'));
     let currentGalleryIndex = [0, 0, 0];
 
     function setGalleryImage(projectIdx, imgIdx) {
@@ -650,6 +734,32 @@
 
     function stepGalleryImage(projectIdx, dir) {
       setGalleryImage(projectIdx, currentGalleryIndex[projectIdx] + dir);
+    }
+
+    // Themis capability viewer: capability N shows screenshot THEMIS_SHOTS[N] (0-based index into the 5 shots:
+    // 0 dashboard, 1 matter, 2 AI Inbox, 3 AI Chat, 4 AI Memory + next best action).
+    const THEMIS_SHOTS = [2, 3, 4, 0, 1];
+    const THEMIS_TAB_ON = 'themis-tab min-w-[210px] lg:min-w-0 shrink-0 lg:shrink flex items-start gap-3 p-3.5 lg:p-4 rounded-xl border-2 border-brand-primary bg-white shadow-md text-left transition-all focus:outline-none focus:ring-2 focus:ring-brand-primary';
+    const THEMIS_TAB_OFF = 'themis-tab min-w-[210px] lg:min-w-0 shrink-0 lg:shrink flex items-start gap-3 p-3.5 lg:p-4 rounded-xl border-2 border-transparent bg-slate-50 hover:bg-white hover:border-slate-200 text-left transition-all focus:outline-none focus:ring-2 focus:ring-brand-primary';
+    let currentThemisFeature = 0;
+
+    function setThemisFeature(i) {
+      currentThemisFeature = (i + THEMIS_SHOTS.length) % THEMIS_SHOTS.length;
+      const n = currentThemisFeature + 1;
+      const lang = document.documentElement.lang === 'en' ? 'en' : 'vi';
+      const dict = translations[lang];
+      const img = document.getElementById('themis-img');
+      if (img) {
+        img.src = verdictGallery(lang)[THEMIS_SHOTS[currentThemisFeature]];
+        img.alt = dict[`themis.f${n}.title`] || '';
+      }
+      document.querySelectorAll('#themis-tabs [role=tab]').forEach((btn, idx) => {
+        const on = idx === currentThemisFeature;
+        btn.className = on ? THEMIS_TAB_ON : THEMIS_TAB_OFF;
+        btn.setAttribute('aria-selected', on ? 'true' : 'false');
+      });
+      const cap = document.getElementById('themis-caption'); // mobile only: the list hides descriptions there
+      if (cap) cap.innerHTML = `<strong class="text-brand-navy">${dict[`themis.f${n}.title`]}</strong> — ${dict[`themis.f${n}.desc`]}`;
     }
 
     // 4 Process Step Data and Switcher
@@ -798,13 +908,12 @@
 
     // Intersection Observer for Scroll Reveal & Number Counting
     document.addEventListener('DOMContentLoaded', () => {
-      // 1. Restore saved language if available
+      // 1. English by default; a visitor's saved choice (VI) wins. The static HTML is Vietnamese.
+      let startLang = 'en';
       try {
-        const savedLang = localStorage.getItem('easyai_lang');
-        if (savedLang === 'en' || savedLang === 'vi') {
-          setLanguage(savedLang);
-        }
+        if (localStorage.getItem('easyai_lang') === 'vi') startLang = 'vi';
       } catch (e) {}
+      setLanguage(startLang);
 
       // 2. Reveal Elements on Scroll
       const revealObserver = new IntersectionObserver((entries, observer) => {

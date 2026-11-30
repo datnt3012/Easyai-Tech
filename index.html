@@ -95,7 +95,7 @@
           <span class="text-xl font-heading font-extrabold tracking-tight text-brand-navy leading-none">
             Easy <span class="text-brand-primary">AI</span>
           </span>
-          <span class="text-[10px] uppercase font-semibold tracking-wider text-slate-500 mt-0.5">Enterprise CRM</span>
+          <span class="hidden sm:block text-[10px] uppercase font-semibold tracking-wider text-slate-500 mt-0.5">Enterprise CRM</span>
         </div>
       </a>
 
@@ -113,7 +113,8 @@
       <!-- Language Switcher & Primary CTA -->
       <div class="flex items-center gap-2.5 sm:gap-4 shrink-0">
         <!-- High-Contrast Segmented Language Switcher -->
-        <div class="flex items-center bg-slate-100 p-1 rounded-full border border-slate-200/90 text-xs font-bold shadow-inner shrink-0" role="group" aria-label="Language selector">
+        <!-- Hidden on phones: the mobile menu has its own language switcher -->
+        <div class="hidden sm:flex items-center bg-slate-100 p-1 rounded-full border border-slate-200/90 text-xs font-bold shadow-inner shrink-0" role="group" aria-label="Language selector">
           <button id="lang-vi" onclick="setLanguage('vi')" class="px-3 py-1 rounded-full bg-brand-primary text-white shadow-sm font-bold transition-all duration-200 flex items-center gap-1.5" aria-pressed="true">
             <span>🇻🇳</span><span>VI</span>
           </button>
@@ -123,9 +124,9 @@
         </div>
 
         <!-- The ONLY Primary Action: "Đặt lịch demo" -->
-        <a href="#demo-form" class="inline-flex items-center justify-center whitespace-nowrap shrink-0 px-3.5 sm:px-4 xl:px-5 py-2 sm:py-2.5 text-xs xl:text-sm font-semibold rounded-lg text-white btn-enterprise-primary shadow-sm transition-all">
+        <a href="#demo-form" class="inline-flex items-center justify-center whitespace-nowrap shrink-0 px-3 sm:px-4 xl:px-5 py-2 sm:py-2.5 text-xs xl:text-sm font-semibold rounded-lg text-white btn-enterprise-primary shadow-sm transition-all">
           <span data-i18n="btn.demo">Đặt lịch demo</span>
-          <svg class="ml-1.5 sm:ml-2 w-4 h-4 shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14 5l7 7m0 0l-7 7m7-7H3"/></svg>
+          <svg class="hidden sm:block ml-1.5 sm:ml-2 w-4 h-4 shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14 5l7 7m0 0l-7 7m7-7H3"/></svg>
         </a>
 
         <!-- Mobile Menu Toggle Button -->
@@ -240,7 +241,7 @@
             <div class="relative w-full h-[360px] sm:h-[380px] lg:h-[390px] card-deck-container select-none">
               
               <!-- THẺ 1: DỰ ÁN VERDICT - LEGALTECH ENTERPRISE - Tilted -7deg -->
-              <div onclick="focusProjectView(0)" onkeydown="if(event.key==='Enter'||event.key===' '){event.preventDefault();focusProjectView(0);}" class="deck-card deck-card-1 group" id="deck-card-0" role="button" tabindex="0" title="Click để xem chi tiết dự án Trợ lý Pháp lý Themis" aria-label="Xem chi tiết dự án Themis — Trợ lý Pháp lý AI">
+              <div onclick="focusProjectView(0)" onkeydown="if(event.key==='Enter'||event.key===' '){event.preventDefault();focusProjectView(0);}" class="deck-card deck-card-1 group" id="deck-card-0" role="button" tabindex="0" title="Click để xem chi tiết dự án Trợ lý Pháp lý Themis" data-i18n-title="a11y.deck0.title" aria-label="Xem chi tiết dự án Themis — Trợ lý Pháp lý AI" data-i18n-aria-label="a11y.deck0.label">
                 <span class="sheen-sweep"></span>
                 <!-- Mini Window Bar -->
                 <div class="bg-brand-navy px-3 py-2 border-b border-brand-navyLight flex items-center justify-between">
@@ -257,16 +258,16 @@
                 <!-- Card Body: Real product screenshot -->
                 <div class="relative bg-white">
                   <span class="absolute top-2 right-2 z-10 inline-flex items-center gap-1 px-2 py-0.5 rounded-full bg-brand-primary text-white text-[9px] font-bold uppercase tracking-wider shadow-sm" data-i18n="proj.p0.flagship">⭐ Flagship</span>
-                  <img src="assets/img/projects/verdict-01.png" alt="Themis — Trợ Lý Pháp Lý AI, giao diện Dashboard" class="w-full h-auto block" loading="lazy" width="1902" height="994">
+                  <img id="deck-img-0" src="assets/img/projects/verdict-vi-01.png" alt="Themis — Trợ Lý Pháp Lý AI, giao diện Dashboard" data-i18n-alt="a11y.deck0.alt" class="w-full h-auto block" loading="lazy" width="1902" height="994">
                   <div class="px-3 py-2 flex items-center justify-between text-[10px] text-slate-500 border-t border-slate-100">
                     <span class="font-bold text-brand-navy truncate" data-i18n="proj.p0.title">Themis — Trợ Lý Pháp Lý AI</span>
-                    <span class="text-indigo-600 font-bold group-hover:translate-x-0.5 transition-transform shrink-0 ml-2">Chi tiết →</span>
+                    <span class="text-indigo-600 font-bold group-hover:translate-x-0.5 transition-transform shrink-0 ml-2" data-i18n="deck.detail">Chi tiết →</span>
                   </div>
                 </div>
               </div>
 
               <!-- THẺ 2: DỰ ÁN QUẢN LÝ KHO VẬN (HL) - Tilted +6deg -->
-              <div onclick="focusProjectView(1)" onkeydown="if(event.key==='Enter'||event.key===' '){event.preventDefault();focusProjectView(1);}" class="deck-card deck-card-2 group" id="deck-card-1" role="button" tabindex="0" title="Click để xem chi tiết dự án Quản lý Kho vận HL" aria-label="Xem chi tiết dự án HL Warehouse">
+              <div onclick="focusProjectView(1)" onkeydown="if(event.key==='Enter'||event.key===' '){event.preventDefault();focusProjectView(1);}" class="deck-card deck-card-2 group" id="deck-card-1" role="button" tabindex="0" title="Click để xem chi tiết dự án Quản lý Kho vận HL" data-i18n-title="a11y.deck1.title" aria-label="Xem chi tiết dự án HL Warehouse" data-i18n-aria-label="a11y.deck1.label">
                 <span class="sheen-sweep"></span>
                 <!-- Mini Window Bar -->
                 <div class="bg-brand-navy px-3 py-2 border-b border-brand-navyLight flex items-center justify-between">
@@ -282,16 +283,16 @@
                 </div>
                 <!-- Card Body: Real product screenshot -->
                 <div class="bg-white">
-                  <img src="assets/img/projects/logistics-01.png" alt="HL Warehouse, giao diện Tổng quan KPI" class="w-full h-auto block" loading="lazy" width="1902" height="994">
+                  <img id="deck-img-1" src="assets/img/projects/logistics-vi-01.png" alt="HL Warehouse, giao diện Tổng quan KPI" data-i18n-alt="a11y.deck1.alt" class="w-full h-auto block" loading="lazy" width="1902" height="994">
                   <div class="px-3 py-2 flex items-center justify-between text-[10px] text-slate-500 border-t border-slate-100">
                     <span class="font-bold text-brand-navy truncate" data-i18n="proj.p1.title">HL Warehouse</span>
-                    <span class="text-brand-primary font-bold group-hover:translate-x-0.5 transition-transform shrink-0 ml-2">Chi tiết →</span>
+                    <span class="text-brand-primary font-bold group-hover:translate-x-0.5 transition-transform shrink-0 ml-2" data-i18n="deck.detail">Chi tiết →</span>
                   </div>
                 </div>
               </div>
 
               <!-- THẺ 3: DỰ ÁN QUẢN LÝ HỢP ĐỒNG (HL CONTRACT HUB) - Tilted -3deg -->
-              <div onclick="focusProjectView(2)" onkeydown="if(event.key==='Enter'||event.key===' '){event.preventDefault();focusProjectView(2);}" class="deck-card deck-card-3 group" id="deck-card-2" role="button" tabindex="0" title="Click để xem chi tiết dự án Quản lý Hợp đồng HL" aria-label="Xem chi tiết dự án HL Contract Hub">
+              <div onclick="focusProjectView(2)" onkeydown="if(event.key==='Enter'||event.key===' '){event.preventDefault();focusProjectView(2);}" class="deck-card deck-card-3 group" id="deck-card-2" role="button" tabindex="0" title="Click để xem chi tiết dự án Quản lý Hợp đồng HL" data-i18n-title="a11y.deck2.title" aria-label="Xem chi tiết dự án HL Contract Hub" data-i18n-aria-label="a11y.deck2.label">
                 <span class="sheen-sweep"></span>
                 <!-- Mini Window Bar -->
                 <div class="bg-brand-navy px-3 py-2 border-b border-brand-navyLight flex items-center justify-between">
@@ -307,10 +308,10 @@
                 </div>
                 <!-- Card Body: Real product screenshot -->
                 <div class="bg-white">
-                  <img src="assets/img/projects/contracthub-01.png" alt="HL Contract Hub, giao diện Quản lý Hợp đồng" class="w-full h-auto block" loading="lazy" width="1902" height="994">
+                  <img id="deck-img-2" src="assets/img/projects/contracthub-vi-01.png" alt="HL Contract Hub, giao diện Quản lý Hợp đồng" data-i18n-alt="a11y.deck2.alt" class="w-full h-auto block" loading="lazy" width="1902" height="994">
                   <div class="px-3 py-2 flex items-center justify-between text-[10px] text-slate-500 border-t border-slate-100">
                     <span class="font-bold text-brand-navy truncate" data-i18n="proj.p2.title">HL Contract Hub</span>
-                    <span class="text-brand-primary font-bold group-hover:translate-x-0.5 transition-transform shrink-0 ml-2">Chi tiết →</span>
+                    <span class="text-brand-primary font-bold group-hover:translate-x-0.5 transition-transform shrink-0 ml-2" data-i18n="deck.detail">Chi tiết →</span>
                   </div>
                 </div>
               </div>
@@ -335,6 +336,85 @@
 
       </div>
 
+    </div>
+  </section>
+
+  <!-- ========================================================================= -->
+  <!-- SECTION 1.2: THEMIS — TRỢ LÝ PHÁP LÝ AI (DỰ ÁN FLAGSHIP) -->
+  <!-- ========================================================================= -->
+  <section id="themis" class="py-16 lg:py-24 bg-white border-b border-brand-border scroll-mt-16">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+
+      <div class="text-center max-w-3xl mx-auto mb-10 lg:mb-12">
+        <span class="inline-flex items-center gap-1.5 text-xs font-bold uppercase tracking-wider text-white bg-brand-primary px-3.5 py-1 rounded-full shadow-sm" data-i18n="themis.badge">⭐ DỰ ÁN FLAGSHIP · TRỢ LÝ PHÁP LÝ AI</span>
+        <h2 class="text-2xl sm:text-3xl lg:text-4xl font-heading font-extrabold text-brand-navy mt-4 mb-3 tracking-tight" style="text-wrap: balance;" data-i18n="themis.title">Themis — Hệ điều hành AI cho hãng luật</h2>
+        <p class="text-sm sm:text-base text-brand-navyMuted max-w-2xl mx-auto" data-i18n="themis.subtitle">Quản lý vụ việc, đọc email, tóm tắt hồ sơ và trả lời câu hỏi. AI làm phần việc lặp lại, luật sư giữ quyết định cuối cùng.</p>
+      </div>
+
+      <div class="grid lg:grid-cols-12 gap-6 lg:gap-10 items-start">
+
+        <!-- Capability list (horizontal chips on mobile) -->
+        <div id="themis-tabs" role="tablist" aria-label="Năng lực của Themis" data-i18n-aria-label="a11y.themis.tabs" class="lg:col-span-4 flex lg:flex-col gap-2.5 overflow-x-auto lg:overflow-visible pb-1 -mx-4 px-4 sm:mx-0 sm:px-0">
+          <button type="button" role="tab" id="themis-tab-0" aria-selected="true" aria-controls="themis-panel" onclick="setThemisFeature(0)" class="themis-tab min-w-[210px] lg:min-w-0 shrink-0 lg:shrink flex items-start gap-3 p-3.5 lg:p-4 rounded-xl border-2 border-brand-primary bg-white shadow-md text-left transition-all focus:outline-none focus:ring-2 focus:ring-brand-primary">
+            <span class="text-xl shrink-0" aria-hidden="true">📥</span>
+            <span class="min-w-0"><span class="block font-bold text-sm text-brand-navy" data-i18n="themis.f1.title">AI Inbox — email tự tìm đúng vụ việc</span><span class="hidden lg:block text-xs text-brand-navyMuted mt-1 leading-relaxed" data-i18n="themis.f1.desc">AI đọc email đến và gợi ý hồ sơ phù hợp kèm mức tin cậy. Bạn xác nhận bằng một cú nhấp, không email nào được tự động lưu.</span></span>
+          </button>
+          <button type="button" role="tab" id="themis-tab-1" aria-selected="false" aria-controls="themis-panel" onclick="setThemisFeature(1)" class="themis-tab min-w-[210px] lg:min-w-0 shrink-0 lg:shrink flex items-start gap-3 p-3.5 lg:p-4 rounded-xl border-2 border-transparent bg-slate-50 hover:bg-white hover:border-slate-200 text-left transition-all focus:outline-none focus:ring-2 focus:ring-brand-primary">
+            <span class="text-xl shrink-0" aria-hidden="true">💬</span>
+            <span class="min-w-0"><span class="block font-bold text-sm text-brand-navy" data-i18n="themis.f2.title">Hỏi đáp theo hồ sơ vụ việc</span><span class="hidden lg:block text-xs text-brand-navyMuted mt-1 leading-relaxed" data-i18n="themis.f2.desc">Hỏi về vụ việc, điểm vướng hoặc nhờ soạn báo cáo trạng thái. Câu trả lời chỉ dựa trên tài liệu của vụ việc và được đối chiếu lại với hồ sơ.</span></span>
+          </button>
+          <button type="button" role="tab" id="themis-tab-2" aria-selected="false" aria-controls="themis-panel" onclick="setThemisFeature(2)" class="themis-tab min-w-[210px] lg:min-w-0 shrink-0 lg:shrink flex items-start gap-3 p-3.5 lg:p-4 rounded-xl border-2 border-transparent bg-slate-50 hover:bg-white hover:border-slate-200 text-left transition-all focus:outline-none focus:ring-2 focus:ring-brand-primary">
+            <span class="text-xl shrink-0" aria-hidden="true">🧠</span>
+            <span class="min-w-0"><span class="block font-bold text-sm text-brand-navy" data-i18n="themis.f3.title">Bộ nhớ AI và hành động tiếp theo</span><span class="hidden lg:block text-xs text-brand-navyMuted mt-1 leading-relaxed" data-i18n="themis.f3.desc">Tóm tắt vụ việc với các dữ kiện được đánh dấu, bấm để mở tài liệu nguồn, cùng gợi ý việc nên làm tiếp theo.</span></span>
+          </button>
+          <button type="button" role="tab" id="themis-tab-3" aria-selected="false" aria-controls="themis-panel" onclick="setThemisFeature(3)" class="themis-tab min-w-[210px] lg:min-w-0 shrink-0 lg:shrink flex items-start gap-3 p-3.5 lg:p-4 rounded-xl border-2 border-transparent bg-slate-50 hover:bg-white hover:border-slate-200 text-left transition-all focus:outline-none focus:ring-2 focus:ring-brand-primary">
+            <span class="text-xl shrink-0" aria-hidden="true">📊</span>
+            <span class="min-w-0"><span class="block font-bold text-sm text-brand-navy" data-i18n="themis.f4.title">Sức khỏe hồ sơ toàn văn phòng</span><span class="hidden lg:block text-xs text-brand-navyMuted mt-1 leading-relaxed" data-i18n="themis.f4.desc">Điểm sức khỏe 0–100 cho từng vụ việc, điểm nghẽn, mốc pháp lý sắp tới và doanh thu trên một màn hình.</span></span>
+          </button>
+          <button type="button" role="tab" id="themis-tab-4" aria-selected="false" aria-controls="themis-panel" onclick="setThemisFeature(4)" class="themis-tab min-w-[210px] lg:min-w-0 shrink-0 lg:shrink flex items-start gap-3 p-3.5 lg:p-4 rounded-xl border-2 border-transparent bg-slate-50 hover:bg-white hover:border-slate-200 text-left transition-all focus:outline-none focus:ring-2 focus:ring-brand-primary">
+            <span class="text-xl shrink-0" aria-hidden="true">🗂️</span>
+            <span class="min-w-0"><span class="block font-bold text-sm text-brand-navy" data-i18n="themis.f5.title">Mọi thứ của một vụ việc ở một nơi</span><span class="hidden lg:block text-xs text-brand-navyMuted mt-1 leading-relaxed" data-i18n="themis.f5.desc">Giai đoạn, công việc, giờ tính phí, chi phí, tài liệu, hạn chót và liên hệ, kèm điểm sức khỏe của chính vụ việc đó.</span></span>
+          </button>
+        </div>
+
+        <!-- Screenshot of the selected capability -->
+        <div id="themis-panel" role="tabpanel" class="lg:col-span-8">
+          <div class="relative">
+            <div class="absolute -inset-1.5 bg-gradient-to-r from-brand-primary/30 to-brand-primary/10 rounded-2xl blur-lg -z-10"></div>
+            <div class="relative rounded-2xl bg-white border border-brand-border shadow-2xl overflow-hidden">
+              <div class="bg-brand-navy px-4 py-3 border-b border-brand-navyLight flex items-center space-x-2">
+                <span class="w-3 h-3 rounded-full bg-red-500/80"></span>
+                <span class="w-3 h-3 rounded-full bg-yellow-500/80"></span>
+                <span class="w-3 h-3 rounded-full bg-brand-accentGreen"></span>
+              </div>
+              <img id="themis-img" src="assets/img/projects/verdict-vi-03.png" alt="AI Inbox — email tự tìm đúng vụ việc" class="w-full h-auto block" loading="lazy" width="1902" height="994">
+            </div>
+          </div>
+          <p id="themis-caption" class="lg:hidden mt-4 text-sm text-brand-navyMuted leading-relaxed"></p>
+          <p class="mt-3 text-[11px] text-slate-400 text-center" data-i18n="themis.note">Ảnh minh hoạ trên dữ liệu mẫu.</p>
+        </div>
+      </div>
+
+      <!-- Trust points (taken from how the product actually behaves) -->
+      <div class="mt-12 grid sm:grid-cols-3 gap-4">
+        <div class="rounded-xl border border-brand-border bg-brand-bgLight p-5">
+          <div class="font-bold text-sm text-brand-navy mb-1" data-i18n="themis.t1.title">Chỉ trả lời từ hồ sơ</div>
+          <p class="text-xs text-brand-navyMuted leading-relaxed" data-i18n="themis.t1.desc">Trợ lý chỉ dùng tài liệu của đúng vụ việc đó và cảnh báo khi một ý chưa đủ căn cứ.</p>
+        </div>
+        <div class="rounded-xl border border-brand-border bg-brand-bgLight p-5">
+          <div class="font-bold text-sm text-brand-navy mb-1" data-i18n="themis.t2.title">AI gợi ý, luật sư quyết định</div>
+          <p class="text-xs text-brand-navyMuted leading-relaxed" data-i18n="themis.t2.desc">Email và đề xuất đều chờ bạn xác nhận. Không có gì tự động lưu vào hồ sơ.</p>
+        </div>
+        <div class="rounded-xl border border-brand-border bg-brand-bgLight p-5">
+          <div class="font-bold text-sm text-brand-navy mb-1" data-i18n="themis.t3.title">Phân quyền theo vụ việc</div>
+          <p class="text-xs text-brand-navyMuted leading-relaxed" data-i18n="themis.t3.desc">Giới hạn ai được xem từng vụ việc, kể cả chặn riêng từng người dùng.</p>
+        </div>
+      </div>
+
+      <div class="mt-10 flex flex-col sm:flex-row items-center justify-center gap-3">
+        <a href="#demo-form" class="inline-flex items-center justify-center px-7 py-3.5 rounded-xl text-sm sm:text-base font-bold text-white btn-enterprise-primary shadow-lg transition-all" data-i18n="themis.cta.demo">Đặt lịch demo Themis</a>
+        <a href="#showcase-details" class="inline-flex items-center justify-center px-7 py-3.5 rounded-xl text-sm sm:text-base font-bold text-brand-navy bg-white border border-brand-border hover:bg-slate-50 transition-all" data-i18n="themis.cta.more">Xem các dự án triển khai</a>
+      </div>
     </div>
   </section>
 
@@ -391,15 +471,15 @@
 
           <!-- Carousel Controls: Dots & Prev/Next Arrows -->
           <div class="flex items-center justify-center gap-4 mt-3.5">
-            <button onclick="stepProjectView(-1)" class="p-1.5 rounded-lg text-slate-400 hover:text-brand-navy hover:bg-slate-100 transition-all focus:outline-none focus:ring-2 focus:ring-brand-primary" aria-label="Previous project" title="Dự án trước">
+            <button onclick="stepProjectView(-1)" class="p-1.5 rounded-lg text-slate-400 hover:text-brand-navy hover:bg-slate-100 transition-all focus:outline-none focus:ring-2 focus:ring-brand-primary" aria-label="Previous project" title="Dự án trước" data-i18n-title="a11y.proj.prev">
               <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 19l-7-7 7-7"/></svg>
             </button>
             <div class="flex items-center gap-1.5" id="project-dots">
-              <span class="w-3 h-2.5 rounded-full bg-brand-primary transition-all cursor-pointer" onclick="switchProjectView(0)" title="Dự án 1: Themis Legal AI"></span>
-              <span class="w-2 h-2 rounded-full bg-slate-300 hover:bg-slate-400 transition-all cursor-pointer" onclick="switchProjectView(1)" title="Dự án 2: Logistics"></span>
-              <span class="w-2 h-2 rounded-full bg-slate-300 hover:bg-slate-400 transition-all cursor-pointer" onclick="switchProjectView(2)" title="Dự án 3: Contract Hub"></span>
+              <span class="w-3 h-2.5 rounded-full bg-brand-primary transition-all cursor-pointer" onclick="switchProjectView(0)" title="Dự án 1: Themis Legal AI" data-i18n-title="a11y.proj.dot0"></span>
+              <span class="w-2 h-2 rounded-full bg-slate-300 hover:bg-slate-400 transition-all cursor-pointer" onclick="switchProjectView(1)" title="Dự án 2: Logistics" data-i18n-title="a11y.proj.dot1"></span>
+              <span class="w-2 h-2 rounded-full bg-slate-300 hover:bg-slate-400 transition-all cursor-pointer" onclick="switchProjectView(2)" title="Dự án 3: Contract Hub" data-i18n-title="a11y.proj.dot2"></span>
             </div>
-            <button onclick="stepProjectView(1)" class="p-1.5 rounded-lg text-slate-400 hover:text-brand-navy hover:bg-slate-100 transition-all focus:outline-none focus:ring-2 focus:ring-brand-primary" aria-label="Next project" title="Dự án tiếp theo">
+            <button onclick="stepProjectView(1)" class="p-1.5 rounded-lg text-slate-400 hover:text-brand-navy hover:bg-slate-100 transition-all focus:outline-none focus:ring-2 focus:ring-brand-primary" aria-label="Next project" title="Dự án tiếp theo" data-i18n-title="a11y.proj.next">
               <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"/></svg>
             </button>
           </div>
@@ -417,23 +497,7 @@
               <span class="w-3 h-3 rounded-full bg-red-500/80"></span>
               <span class="w-3 h-3 rounded-full bg-yellow-500/80"></span>
               <span class="w-3 h-3 rounded-full bg-brand-accentGreen"></span>
-              <span id="project-mockup-url" class="ml-3 text-xs font-mono text-slate-300">themis.easyai.internal/contract-audit-redline</span>
             </div>
-            <div class="flex items-center space-x-3 text-xs text-slate-300">
-              <span class="inline-flex items-center gap-1.5">
-                <span class="w-2 h-2 rounded-full bg-brand-accentGreen animate-pulse"></span>
-                <span id="project-mockup-status" class="font-mono text-white" data-i18n="proj.p0.status">AI Engine: Legal LLM Fine-Tuned · On-Premise Isolated · VIAC / ICC Ready</span>
-              </span>
-            </div>
-          </div>
-
-          <!-- Deployment Context Strip -->
-          <div class="bg-brand-bgLight px-6 py-2.5 border-b border-brand-border flex flex-wrap items-center justify-between gap-3 text-xs">
-            <div class="flex items-center gap-2 text-slate-700">
-              <span class="w-2 h-2 rounded-full bg-brand-primary"></span>
-              <span id="project-mockup-client" class="font-semibold text-brand-navy" data-i18n="proj.p0.client">Triển khai thực tế tại một Tập đoàn Năng lượng & Xây dựng hàng đầu (Audit danh mục HĐ $185M+)</span>
-            </div>
-            <span class="text-brand-navyMuted font-mono" data-i18n="proj.sync">Dữ liệu thời gian thực: Đồng bộ 12:45:00</span>
           </div>
 
           <!-- ============================================================== -->
@@ -443,19 +507,20 @@
             <!-- Real product screenshots -->
             <div class="relative rounded-xl border border-brand-border overflow-hidden bg-slate-50">
               <span class="absolute top-3 left-3 z-10 inline-flex items-center gap-1 px-2.5 py-1 rounded-full bg-brand-primary text-white text-[10px] font-bold uppercase tracking-wider shadow-sm" data-i18n="proj.p0.flagship">⭐ Flagship</span>
-              <img id="gallery-img-0" src="assets/img/projects/verdict-01.png" alt="Ảnh chụp giao diện sản phẩm Themis Legal AI" class="w-full h-auto block" loading="lazy" width="1902" height="994">
-              <button onclick="stepGalleryImage(0,-1)" class="absolute left-2 top-1/2 -translate-y-1/2 p-2 rounded-full bg-white/90 hover:bg-white border border-brand-border shadow-sm text-brand-navy transition-all focus:outline-none focus:ring-2 focus:ring-brand-primary" aria-label="Ảnh trước">
+              <img id="gallery-img-0" src="assets/img/projects/verdict-vi-01.png" alt="Ảnh chụp giao diện sản phẩm Themis Legal AI" data-i18n-alt="a11y.g0.alt" class="w-full h-auto block" loading="lazy" width="1902" height="994">
+              <button onclick="stepGalleryImage(0,-1)" class="absolute left-2 top-1/2 -translate-y-1/2 p-2 rounded-full bg-white/90 hover:bg-white border border-brand-border shadow-sm text-brand-navy transition-all focus:outline-none focus:ring-2 focus:ring-brand-primary" aria-label="Ảnh trước" data-i18n-aria-label="a11y.img.prev">
                 <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 19l-7-7 7-7"/></svg>
               </button>
-              <button onclick="stepGalleryImage(0,1)" class="absolute right-2 top-1/2 -translate-y-1/2 p-2 rounded-full bg-white/90 hover:bg-white border border-brand-border shadow-sm text-brand-navy transition-all focus:outline-none focus:ring-2 focus:ring-brand-primary" aria-label="Ảnh tiếp theo">
+              <button onclick="stepGalleryImage(0,1)" class="absolute right-2 top-1/2 -translate-y-1/2 p-2 rounded-full bg-white/90 hover:bg-white border border-brand-border shadow-sm text-brand-navy transition-all focus:outline-none focus:ring-2 focus:ring-brand-primary" aria-label="Ảnh tiếp theo" data-i18n-aria-label="a11y.img.next">
                 <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"/></svg>
               </button>
             </div>
-            <div class="flex items-center justify-center gap-1.5 mt-3" id="gallery-dots-0" role="tablist" aria-label="Chọn ảnh minh hoạ Themis">
-              <span onclick="setGalleryImage(0,0)" class="w-3 h-2.5 rounded-full bg-brand-primary cursor-pointer transition-all" role="tab" aria-selected="true" aria-label="Ảnh 1: Dashboard"></span>
-              <span onclick="setGalleryImage(0,1)" class="w-2 h-2 rounded-full bg-slate-300 hover:bg-slate-400 cursor-pointer transition-all" role="tab" aria-selected="false" aria-label="Ảnh 2: Danh sách hồ sơ"></span>
-              <span onclick="setGalleryImage(0,2)" class="w-2 h-2 rounded-full bg-slate-300 hover:bg-slate-400 cursor-pointer transition-all" role="tab" aria-selected="false" aria-label="Ảnh 3: Chi tiết hồ sơ (AI Memory)"></span>
-              <span onclick="setGalleryImage(0,3)" class="w-2 h-2 rounded-full bg-slate-300 hover:bg-slate-400 cursor-pointer transition-all" role="tab" aria-selected="false" aria-label="Ảnh 4: AI Inbox"></span>
+            <div class="flex items-center justify-center gap-1.5 mt-3" id="gallery-dots-0" role="tablist" aria-label="Chọn ảnh minh hoạ Themis" data-i18n-aria-label="a11y.g0.tabs">
+              <span onclick="setGalleryImage(0,0)" class="w-3 h-2.5 rounded-full bg-brand-primary cursor-pointer transition-all" role="tab" aria-selected="true" aria-label="Ảnh 1: Dashboard" data-i18n-aria-label="a11y.g0.d1"></span>
+              <span onclick="setGalleryImage(0,1)" class="w-2 h-2 rounded-full bg-slate-300 hover:bg-slate-400 cursor-pointer transition-all" role="tab" aria-selected="false" aria-label="Ảnh 2: Bên trong hồ sơ vụ việc" data-i18n-aria-label="a11y.g0.d2"></span>
+              <span onclick="setGalleryImage(0,2)" class="w-2 h-2 rounded-full bg-slate-300 hover:bg-slate-400 cursor-pointer transition-all" role="tab" aria-selected="false" aria-label="Ảnh 3: AI Inbox tự khớp email với vụ việc" data-i18n-aria-label="a11y.g0.d3"></span>
+              <span onclick="setGalleryImage(0,3)" class="w-2 h-2 rounded-full bg-slate-300 hover:bg-slate-400 cursor-pointer transition-all" role="tab" aria-selected="false" aria-label="Ảnh 4: AI Chat trả lời theo tài liệu vụ việc" data-i18n-aria-label="a11y.g0.d4"></span>
+              <span onclick="setGalleryImage(0,4)" class="w-2 h-2 rounded-full bg-slate-300 hover:bg-slate-400 cursor-pointer transition-all" role="tab" aria-selected="false" aria-label="Ảnh 5: AI Memory và Next Best Action" data-i18n-aria-label="a11y.g0.d5"></span>
             </div>
             <div class="mt-5">
               <a href="#demo-form" class="block text-center w-full py-2.5 rounded-lg bg-brand-navy text-white text-xs font-bold hover:bg-brand-navyLight transition-colors" data-i18n="proj.p0.nba.btn">
@@ -470,18 +535,18 @@
           <div id="project-view-1" class="p-6 hidden">
             <!-- Real product screenshots -->
             <div class="relative rounded-xl border border-brand-border overflow-hidden bg-slate-50">
-              <img id="gallery-img-1" src="assets/img/projects/logistics-01.png" alt="Ảnh chụp giao diện Tổng quan KPI kho vận" class="w-full h-auto block" loading="lazy" width="1902" height="994">
-              <button onclick="stepGalleryImage(1,-1)" class="absolute left-2 top-1/2 -translate-y-1/2 p-2 rounded-full bg-white/90 hover:bg-white border border-brand-border shadow-sm text-brand-navy transition-all focus:outline-none focus:ring-2 focus:ring-brand-primary" aria-label="Ảnh trước">
+              <img id="gallery-img-1" src="assets/img/projects/logistics-vi-01.png" alt="Ảnh chụp giao diện Tổng quan KPI kho vận" data-i18n-alt="a11y.g1.alt" class="w-full h-auto block" loading="lazy" width="1902" height="994">
+              <button onclick="stepGalleryImage(1,-1)" class="absolute left-2 top-1/2 -translate-y-1/2 p-2 rounded-full bg-white/90 hover:bg-white border border-brand-border shadow-sm text-brand-navy transition-all focus:outline-none focus:ring-2 focus:ring-brand-primary" aria-label="Ảnh trước" data-i18n-aria-label="a11y.img.prev">
                 <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 19l-7-7 7-7"/></svg>
               </button>
-              <button onclick="stepGalleryImage(1,1)" class="absolute right-2 top-1/2 -translate-y-1/2 p-2 rounded-full bg-white/90 hover:bg-white border border-brand-border shadow-sm text-brand-navy transition-all focus:outline-none focus:ring-2 focus:ring-brand-primary" aria-label="Ảnh tiếp theo">
+              <button onclick="stepGalleryImage(1,1)" class="absolute right-2 top-1/2 -translate-y-1/2 p-2 rounded-full bg-white/90 hover:bg-white border border-brand-border shadow-sm text-brand-navy transition-all focus:outline-none focus:ring-2 focus:ring-brand-primary" aria-label="Ảnh tiếp theo" data-i18n-aria-label="a11y.img.next">
                 <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"/></svg>
               </button>
             </div>
-            <div class="flex items-center justify-center gap-1.5 mt-3" id="gallery-dots-1" role="tablist" aria-label="Chọn ảnh minh hoạ HL Warehouse">
-              <span onclick="setGalleryImage(1,0)" class="w-3 h-2.5 rounded-full bg-brand-primary cursor-pointer transition-all" role="tab" aria-selected="true" aria-label="Ảnh 1: Tổng quan KPI"></span>
-              <span onclick="setGalleryImage(1,1)" class="w-2 h-2 rounded-full bg-slate-300 hover:bg-slate-400 cursor-pointer transition-all" role="tab" aria-selected="false" aria-label="Ảnh 2: Quản lý Kho"></span>
-              <span onclick="setGalleryImage(1,2)" class="w-2 h-2 rounded-full bg-slate-300 hover:bg-slate-400 cursor-pointer transition-all" role="tab" aria-selected="false" aria-label="Ảnh 3: Xuất Nhập Kho"></span>
+            <div class="flex items-center justify-center gap-1.5 mt-3" id="gallery-dots-1" role="tablist" aria-label="Chọn ảnh minh hoạ HL Warehouse" data-i18n-aria-label="a11y.g1.tabs">
+              <span onclick="setGalleryImage(1,0)" class="w-3 h-2.5 rounded-full bg-brand-primary cursor-pointer transition-all" role="tab" aria-selected="true" aria-label="Ảnh 1: Tổng quan KPI" data-i18n-aria-label="a11y.g1.d1"></span>
+              <span onclick="setGalleryImage(1,1)" class="w-2 h-2 rounded-full bg-slate-300 hover:bg-slate-400 cursor-pointer transition-all" role="tab" aria-selected="false" aria-label="Ảnh 2: Quản lý Kho" data-i18n-aria-label="a11y.g1.d2"></span>
+              <span onclick="setGalleryImage(1,2)" class="w-2 h-2 rounded-full bg-slate-300 hover:bg-slate-400 cursor-pointer transition-all" role="tab" aria-selected="false" aria-label="Ảnh 3: Xuất Nhập Kho" data-i18n-aria-label="a11y.g1.d3"></span>
             </div>
             <div class="mt-5">
               <a href="#demo-form" class="block text-center w-full py-2.5 rounded-lg bg-brand-navy text-white text-xs font-bold hover:bg-brand-navyLight transition-colors" data-i18n="proj.p1.nba.btn">
@@ -496,18 +561,18 @@
           <div id="project-view-2" class="p-6 hidden">
             <!-- Real product screenshots -->
             <div class="relative rounded-xl border border-brand-border overflow-hidden bg-slate-50">
-              <img id="gallery-img-2" src="assets/img/projects/contracthub-01.png" alt="Ảnh chụp giao diện Quản lý Hợp đồng HL" class="w-full h-auto block" loading="lazy" width="1902" height="994">
-              <button onclick="stepGalleryImage(2,-1)" class="absolute left-2 top-1/2 -translate-y-1/2 p-2 rounded-full bg-white/90 hover:bg-white border border-brand-border shadow-sm text-brand-navy transition-all focus:outline-none focus:ring-2 focus:ring-brand-primary" aria-label="Ảnh trước">
+              <img id="gallery-img-2" src="assets/img/projects/contracthub-vi-01.png" alt="Ảnh chụp giao diện Quản lý Hợp đồng HL" data-i18n-alt="a11y.g2.alt" class="w-full h-auto block" loading="lazy" width="1902" height="994">
+              <button onclick="stepGalleryImage(2,-1)" class="absolute left-2 top-1/2 -translate-y-1/2 p-2 rounded-full bg-white/90 hover:bg-white border border-brand-border shadow-sm text-brand-navy transition-all focus:outline-none focus:ring-2 focus:ring-brand-primary" aria-label="Ảnh trước" data-i18n-aria-label="a11y.img.prev">
                 <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 19l-7-7 7-7"/></svg>
               </button>
-              <button onclick="stepGalleryImage(2,1)" class="absolute right-2 top-1/2 -translate-y-1/2 p-2 rounded-full bg-white/90 hover:bg-white border border-brand-border shadow-sm text-brand-navy transition-all focus:outline-none focus:ring-2 focus:ring-brand-primary" aria-label="Ảnh tiếp theo">
+              <button onclick="stepGalleryImage(2,1)" class="absolute right-2 top-1/2 -translate-y-1/2 p-2 rounded-full bg-white/90 hover:bg-white border border-brand-border shadow-sm text-brand-navy transition-all focus:outline-none focus:ring-2 focus:ring-brand-primary" aria-label="Ảnh tiếp theo" data-i18n-aria-label="a11y.img.next">
                 <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"/></svg>
               </button>
             </div>
-            <div class="flex items-center justify-center gap-1.5 mt-3" id="gallery-dots-2" role="tablist" aria-label="Chọn ảnh minh hoạ Contract Hub">
-              <span onclick="setGalleryImage(2,0)" class="w-3 h-2.5 rounded-full bg-brand-primary cursor-pointer transition-all" role="tab" aria-selected="true" aria-label="Ảnh 1: Quản lý Hợp đồng"></span>
-              <span onclick="setGalleryImage(2,1)" class="w-2 h-2 rounded-full bg-slate-300 hover:bg-slate-400 cursor-pointer transition-all" role="tab" aria-selected="false" aria-label="Ảnh 2: Đối soát viễn thông"></span>
-              <span onclick="setGalleryImage(2,2)" class="w-2 h-2 rounded-full bg-slate-300 hover:bg-slate-400 cursor-pointer transition-all" role="tab" aria-selected="false" aria-label="Ảnh 3: Báo Cáo"></span>
+            <div class="flex items-center justify-center gap-1.5 mt-3" id="gallery-dots-2" role="tablist" aria-label="Chọn ảnh minh hoạ Contract Hub" data-i18n-aria-label="a11y.g2.tabs">
+              <span onclick="setGalleryImage(2,0)" class="w-3 h-2.5 rounded-full bg-brand-primary cursor-pointer transition-all" role="tab" aria-selected="true" aria-label="Ảnh 1: Quản lý Hợp đồng" data-i18n-aria-label="a11y.g2.d1"></span>
+              <span onclick="setGalleryImage(2,1)" class="w-2 h-2 rounded-full bg-slate-300 hover:bg-slate-400 cursor-pointer transition-all" role="tab" aria-selected="false" aria-label="Ảnh 2: Đối soát viễn thông" data-i18n-aria-label="a11y.g2.d2"></span>
+              <span onclick="setGalleryImage(2,2)" class="w-2 h-2 rounded-full bg-slate-300 hover:bg-slate-400 cursor-pointer transition-all" role="tab" aria-selected="false" aria-label="Ảnh 3: Báo Cáo" data-i18n-aria-label="a11y.g2.d3"></span>
             </div>
             <div class="mt-5">
               <a href="#demo-form" class="block text-center w-full py-2.5 rounded-lg bg-brand-navy text-white text-xs font-bold hover:bg-brand-navyLight transition-colors" data-i18n="proj.p2.nba.btn">
@@ -1393,7 +1458,7 @@
       <!-- Bottom Bar -->
       <div class="pt-8 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-slate-400">
         <div>
-          © 2026 EASY AI TECHNOLOGY JOINT STOCK COMPANY. All rights reserved.
+          © 2021 EASY AI TECHNOLOGY JOINT STOCK COMPANY. All rights reserved.
         </div>
         <div class="flex items-center space-x-6 text-[11px]">
           <span data-i18n="footer.privacy">Chính Sách Bảo Mật</span>
